@@ -229,4 +229,8 @@ siteLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>
   menuButton.setAttribute('aria-label','Open navigation menu');
 }));
 </script>
+<script>
+/* safety net: show all sections after 1.5s even if scroll detection fails */
+setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('visible')});},1500);
+</script>
 </body></html>
